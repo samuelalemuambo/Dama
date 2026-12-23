@@ -1,0 +1,6 @@
+{
+  "name": "Dama Club",
+  "description": "Play authentic Ethiopian Dama (ዳማ) with double corner on the left, curated openings with common mistakes, tactical traps, and engine game analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

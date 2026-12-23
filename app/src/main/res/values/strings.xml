@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Dama Club</string>
+    <string name="tagline">Ethiopian Dama · Openings, Traps &amp; Analysis</string>
+    <string name="nav_club">Club</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_openings">Openings</string>
+    <string name="nav_traps">Traps</string>
+    <string name="cd_flip_board">Flip board orientation</string>
+    <string name="cd_undo_move">Undo last move</string>
+    <string name="cd_restart_game">Restart game</string>
+    <string name="cd_toggle_numbers">Toggle square numbers</string>
+    <string name="cd_toggle_hints">Show hint move</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_step_back">Previous move</string>
+    <string name="cd_step_forward">Next move</string>
+    <string name="cd_reset_line">Reset line</string>
+</resources>
